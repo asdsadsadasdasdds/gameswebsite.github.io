@@ -40,8 +40,8 @@
   .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 40px 64px; }
 
   .hero {
-    position: relative; min-height: 270px; display: grid; place-content: center; text-align: center; gap: 10px;
-    padding: 32px 24px; color: #fff; border: 2px solid #111;
+    position: relative; min-height: 300px; display: grid; place-content: center; text-align: center; gap: 10px;
+    padding: 32px 24px; color: #fff; border: 2px solid #111; margin-bottom: 22px;
     background: linear-gradient(135deg, #1e3c72, #2a9df4 60%, #6a3fd6);
   }
   .hero .tag { font-size: .85rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: .9; }
@@ -60,7 +60,7 @@
   .tile small { font-size: .95rem; color: var(--blue-dark); font-weight: 600; }
   .tile:hover { transform: translateY(-4px); box-shadow: 5px 5px 0 var(--blue); }
 
-  .hero.has-img { background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), var(--img) center/cover no-repeat, #1e3c72; }
+  .hero.has-img { background: linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.48)), var(--img) center/cover no-repeat, #1e3c72; }
   .tile.has-img { background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), var(--img) center/cover no-repeat, #fff; color: #fff; }
   .tile.has-img small { color: #fff; }
 
@@ -98,19 +98,32 @@
 </nav>
 
 <main class="wrap">
-  <!-- Upcoming game / pre-order banner: replace the text (and add a background image if you like) -->
-  <section class="hero" aria-label="Upcoming game" data-img="images/explore/gta-vi.jpg">
-    <span class="tag">Pre-order &middot; Launches 19 November</span>
+  <section class="hero" aria-label="Grand Theft Auto VI feature" data-product="gta-vi-ps5">
+    <span class="tag">Coming soon</span>
     <h1>Grand Theft Auto VI</h1>
     <p>Coming to PS5 and Xbox Series X|S.</p>
-    <a class="btn" href="gaming.html?q=grand%20theft%20auto">Pre-order now</a>
+    <a class="btn" href="gaming.html?q=grand%20theft%20auto">Explore the game</a>
+  </section>
+
+  <section class="hero" aria-label="The Legend of Zelda feature" data-img="https://cdn.mos.cms.futurecdn.net/YLDpAusVDaCQGauHQiRZ44-1920-80.jpg">
+    <span class="tag">Enter the kingdom</span>
+    <h1>The Legend of Zelda</h1>
+    <p>Discover the world of Hyrule.</p>
+    <a class="btn" href="gaming.html?q=zelda">Explore Zelda</a>
+  </section>
+
+  <section class="hero" aria-label="Forza Horizon feature" data-img="https://xboxwire.thesourcemediaassets.com/sites/8/2026/01/FH6_Evergreen_KeyArt_Branded-Horizontal_3840x2160-b1d85e76b095948dcc66-1900x1080.jpg">
+    <span class="tag">Take the wheel</span>
+    <h1>Forza Horizon</h1>
+    <p>Discover the latest Forza Horizon games.</p>
+    <a class="btn" href="gaming.html?q=forza">Explore Forza</a>
   </section>
 
   <h2>Explore Game Series</h2>
   <section class="series" aria-label="Game series">
-    <a class="tile" href="gaming.html?q=zelda" data-img="images/explore/zelda.jpg">The Legend of Zelda<small>Shop the series</small></a>
-    <a class="tile" href="gaming.html?q=mario%20kart" data-product="mario-kart-world">Mario Kart<small>Shop the series</small></a>
-    <a class="tile" href="gaming.html?q=forza" data-img="images/explore/forza-horizon.jpg">Forza Horizon<small>Shop the series</small></a>
+    <a class="tile" href="gaming.html?q=zelda" data-product="zelda-ocarina-of-time">The Legend of Zelda<small>Shop the series</small></a>
+    <a class="tile" href="gaming.html?q=mario%20kart" data-product="mario-kart-world">Mario Kart World<small>Shop the series</small></a>
+    <a class="tile" href="gaming.html?q=forza" data-product="forza-horizon-6">Forza Horizon<small>Shop the series</small></a>
   </section>
 </main>
 
